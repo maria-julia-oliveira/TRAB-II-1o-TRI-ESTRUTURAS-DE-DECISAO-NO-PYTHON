@@ -107,3 +107,4 @@ elif media1 >= 4 and media1 <= 6:
   print("D")
 elif media1 >= 4 and media1 <= 0:
   print("E")
+if 
